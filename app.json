@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "RkWorld Requisition",
+    "slug": "rkworld-requisition",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f172a"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0f172a"
+      },
+      "package": "com.rkworld.requisition"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "sdkVersion": "50.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "7d6d631a-1b85-4d0e-a1a3-9b9bf03794c3"
+      }
+    },
+    "owner": "sid191122"
+  }
+}
